@@ -1,0 +1,39 @@
+name: Feature request
+description: Propose a focused feature or improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What should the project make possible, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the smallest change that solves the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Signing and token access
+        - Web UI and jobs
+        - Installer and deployment
+        - API and integrations
+        - Documentation
+        - Installation guide
+        - Other
+    validations:
+      required: true

@@ -1,0 +1,60 @@
+name: Bug report
+description: Report a reproducible defect in SealForge.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include token PINs, private keys, API keys, recovery codes, or
+        production audit data. Report vulnerabilities privately via the security
+        policy, not in a public issue.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: Describe the defect and its impact.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Give the smallest sequence that reproduces the defect.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SealForge version
+      placeholder: "1.0.0 or commit SHA"
+    validations:
+      required: true
+  - type: dropdown
+    id: deployment
+    attributes:
+      label: Deployment
+      options:
+        - TUI installer
+        - Docker Compose
+        - Built from source
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: sanitized
+    attributes:
+      label: Sanitized report
+      options:
+        - label: I removed credentials, PINs, keys, and production data.
+          required: true

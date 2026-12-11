@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: mailto:security@getsealforge.com
+    about: Report vulnerabilities privately. Do not open a public issue.
+  - name: SealForge website
+    url: https://getsealforge.com
+    about: Product overview, installation and operator documentation.
