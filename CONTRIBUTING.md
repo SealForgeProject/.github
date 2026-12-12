@@ -15,7 +15,7 @@ Security reports are handled privately; see [SECURITY.md](SECURITY.md).
 
 - Application, installer, and operator documentation:
   [SealForgeProject/sealforge](https://github.com/SealForgeProject/sealforge)
-- Public website: [SealForgeProject/sealforge-site](https://github.com/SealForgeProject/sealforge-site)
+- Public website: [SealForgeProject/site](https://github.com/SealForgeProject/site)
 
 ## Licensing
 
