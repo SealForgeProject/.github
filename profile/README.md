@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SealForgeProject/.github/main/assets/sealforge-banner.png" alt="SealForge — Sign code, keep your keys." width="1128">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SealForgeProject/.github/main/assets/logo-on-dark.svg">
+    <img src="https://raw.githubusercontent.com/SealForgeProject/.github/main/assets/logo-on-light.svg" alt="SealForge" width="600">
+  </picture>
 </p>
 
 # SealForge
