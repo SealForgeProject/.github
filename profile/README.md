@@ -20,7 +20,7 @@ SealForge is a self-hosted code-signing platform for teams and build pipelines. 
 
 ## Explore SealForge
 
-[Website](https://getsealforge.com) · [Application source](https://github.com/SealForgeProject/sealforge) · [Website source](https://github.com/SealForgeProject/site)
+[Website](https://getsealforge.com) · [Application source](https://github.com/SealForgeProject/sealforge) · [CLI source](https://github.com/SealForgeProject/cli) · [Website source](https://github.com/SealForgeProject/site)
 
 [LinkedIn](https://www.linkedin.com/company/SealForgeProject) · [YouTube](https://www.youtube.com/@SealForgeProject)
 
