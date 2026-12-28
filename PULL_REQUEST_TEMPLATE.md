@@ -12,3 +12,5 @@ List the commands or checks you ran and their results.
 - [ ] Affected callers, tests, and documentation are updated.
 - [ ] No PINs, private keys, API keys, recovery codes, or production data are included.
 - [ ] Third-party notices and licensing are preserved.
+- [ ] The pull request title follows the commit message format in
+  [CONTRIBUTING.md](CONTRIBUTING.md).
